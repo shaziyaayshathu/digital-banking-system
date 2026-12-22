@@ -1,0 +1,22 @@
+
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+application-local.properties
